@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CheatTableDecrypt")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da6cf78beed7dafa8b847892cff5e4eb5c7d65c2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6c4e1126154b09e597535d39ecfd7c208637fe92")]
 [assembly: System.Reflection.AssemblyProductAttribute("CheatTableDecrypt")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CheatTableDecrypt")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
