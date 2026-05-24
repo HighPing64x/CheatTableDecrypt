@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "VA4GY0wMqpM=",
+  "success": true,
+  "projectFilePath": "D:\\.C#\\CheatTableDecrypt\\CheatTableDecrypt.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\w\\.nuget\\packages\\icsharpcode.sharpziplib\\0.86.0.518\\icsharpcode.sharpziplib.0.86.0.518.nupkg.sha512",
+    "C:\\Users\\w\\.nuget\\packages\\spectre.console\\0.48.0\\spectre.console.0.48.0.nupkg.sha512",
+    "C:\\Users\\w\\.nuget\\packages\\spectre.console.cli\\0.48.0\\spectre.console.cli.0.48.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "已使用“.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1”而不是项目目标框架“net10.0”还原包“ICSharpCode.SharpZipLib 0.86.0.518”。此包可能与项目不完全兼容。",
+      "projectPath": "D:\\.C#\\CheatTableDecrypt\\CheatTableDecrypt.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\.C#\\CheatTableDecrypt\\CheatTableDecrypt.csproj",
+      "libraryId": "ICSharpCode.SharpZipLib",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
