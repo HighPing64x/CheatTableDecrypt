@@ -27,3 +27,31 @@ CT解密已测试成功，EXE解密未测试
 本来想做加密的但是死活做不到
 
 如果会做的可以提issue
+
+---
+
+## 从源码构建
+
+需要 .NET 10 SDK（<https://dotnet.microsoft.com/download>）。在仓库根目录执行：
+
+```powershell
+dotnet build -c Release
+
+# 直接运行，`--` 之后的参数会原样传给程序
+dotnet run -- decrypt "Hack.CT"
+```
+
+## 命令行参数
+
+除了双击 exe 进入的交互界面，程序也支持直接带参数运行：
+
+| 命令 | 用法 | 作用 |
+| --- | --- | --- |
+| `decrypt` | `decrypt <input> [-o output]` | 解密 .CT / .CETRAINER 脚本 |
+| `unpack` | `unpack <exe> [outDir]` | 解开编译后的 .EXE 内的脚本 |
+| `inspect` | `inspect <file>` | 只打印解密后的文件头（含 `CHEAT` 头与压缩块大小），排查“解不开”时用 |
+
+## Python 脚本依赖
+
+`CT脚本解密.py` 只用到标准库（`sys` / `os` / `zlib`），装好 Python 3 即可运行，不需要额外 `pip install`。
+
